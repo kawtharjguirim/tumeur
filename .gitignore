@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Modèles entraînés (trop lourds pour Git)
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+models/
+checkpoints/
+
+# Données (trop lourdes pour Git)
+data/
+datasets/
+*.csv
+*.npy
+*.npz
+
+# Docker
+.dockerignore
+
+# MLflow / TensorBoard
+mlruns/
+logs/
+runs/
+
+# Divers
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/
